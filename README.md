@@ -20,7 +20,7 @@ One run, unattended, deterministic given the same live data:
 
 1. **Discover** — trending Solana tokens (CoinGecko `/search/trending` +
    `/coins/markets`, category `solana-ecosystem`) and newly created Solana
-   pools (CoinGecko onchain `/onchain/networks/solana/pools/new` when a key
+   pools (CoinGecko onchain `/onchain/networks/solana/new_pools` when a key
    is set; GeckoTerminal public API otherwise).
 2. **Deep-dive** each candidate — live price/market data, pool liquidity and
    price action, and onchain verification via Solana RPC: is the mint
@@ -78,7 +78,7 @@ driven by it:
   candidate discovery and live price / market-cap / volume / 24h change.
 - `/coins/{id}` and `/coins/solana/contract/{mint}` — token detail and
   Solana mint resolution.
-- `/onchain/networks/solana/pools/new` and `/onchain/networks/solana/tokens/{mint}`
+- `/onchain/networks/solana/new_pools` and `/onchain/networks/solana/tokens/{mint}`
   (key required) — newest pools, pool liquidity, token price action.
 - When no key is set, onchain pool discovery falls back to GeckoTerminal
   (CoinGecko's own DEX data service, public API, no key) — the CoinGecko v3

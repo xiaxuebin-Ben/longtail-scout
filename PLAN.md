@@ -50,7 +50,7 @@ wants every number traceable to its source, not invented.
 How it works (one run, unattended, deterministic given the same data):
 1. **Discover** candidates — trending Solana tokens (CoinGecko v3
    /search/trending + /coins/markets, category solana-ecosystem) and newly
-   created Solana pools (CoinGecko onchain /onchain/networks/solana/pools/new
+   created Solana pools (CoinGecko onchain /onchain/networks/solana/new_pools
    when a key is present; GeckoTerminal public API — CoinGecko's own DEX data
    service, no key — as fallback).
 2. **Deep-dive** each candidate — live price/market data (v3), pool liquidity
