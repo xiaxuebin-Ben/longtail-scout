@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/*.json
+data/*.html
+!.gitkeep
+.DS_Store
